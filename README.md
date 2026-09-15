@@ -28,44 +28,41 @@
 1. 下载并安装 [Godot Engine](https://godotengine.org/download/)。
 2. 克隆本仓库到本地：
    ```bash
-   git clone [https://github.com/ypcdeath/Godot-project-2DGame-nxu.git](https://github.com/ypcdeath/Godot-project-2DGame-nxu.git)
-打开 Godot 引擎，点击 Import (导入)，选择本项目文件夹下的 project.godot 文件。
+   git clone https://github.com/ypcdeath/Godot-project-2DGame-nxu.git
+   ```
+3. 打开 Godot 引擎，点击 **Import (导入)**，选择本项目文件夹下的 `project.godot` 文件。
+4. 点击右上角的 **Play (运行)** 按钮（或按 F5）即可体验游戏。
 
-点击右上角的 Play (运行) 按钮（或按 F5）即可体验游戏。
+### 🙏 鸣谢
+特别感谢 [timothyqiu](https://github.com/timothyqiu) 提供的优质教程与开源思路。
 
-🙏 鸣谢
-特别感谢 timothyqiu 提供的优质教程与开源思路。
+---
 
-English Version
-📖 Introduction
-This is a 2D platformer game developed using the Godot Engine during the summer vacation. The project was built by following the tutorials and guidance of timothyqiu. The main goal of this repository is to learn the Godot workflow, the Node system, GDScript programming, and core mechanics of 2D game development.
+## English Version
 
-✨ Features
-TileMap Level Design: Built floating islands and terrains using the 2D TileMap system.
+### 📖 Introduction
+This is a 2D platformer game developed using the Godot Engine during the summer vacation. The project was built by following the tutorials and guidance of [timothyqiu](https://github.com/timothyqiu). The main goal of this repository is to learn the Godot workflow, the Node system, GDScript programming, and core mechanics of 2D game development.
 
-Player Controller: Smooth character movement, jumping mechanics, and physics collisions.
+### ✨ Features
+- **TileMap Level Design**: Built floating islands and terrains using the 2D TileMap system.
+- **Player Controller**: Smooth character movement, jumping mechanics, and physics collisions.
+- **Dynamic Visuals**: Implemented a Parallax Background (sky and clouds) for a sense of depth.
+- **Interaction & UI**:
+  - Coin collection mechanics.
+  - Real-time UI updates including a coin counter and menu buttons.
+- **Clean Node Structure**: Organized scene tree with separated modules for Player, Enemies, Coins, etc.
 
-Dynamic Visuals: Implemented a Parallax Background (sky and clouds) for a sense of depth.
+### 🖼️ Screenshots
+![Gameplay Screenshot](https://github.com/user-attachments/assets/da8e97b1-84f9-486b-81a2-7633d50bf5e6)
 
-Interaction & UI:
+### 🚀 Getting Started
+1. Download and install [Godot Engine](https://godotengine.org/download/).
+2. Clone this repository:
+   ```bash
+   git clone https://github.com/ypcdeath/Godot-project-2DGame-nxu.git
+   ```
+3. Open Godot, click **Import**, and select the `project.godot` file in this repository.
+4. Click the **Play** button (or press F5) to run the game.
 
-Coin collection mechanics.
-
-Real-time UI updates including a coin counter and menu buttons.
-
-Clean Node Structure: Organized scene tree with separated modules for Player, Enemies, Coins, etc.
-
-🖼️ Screenshots
-🚀 Getting Started
-Download and install Godot Engine.
-
-Clone this repository:
-
-Bash
-git clone [https://github.com/ypcdeath/Godot-project-2DGame-nxu.git](https://github.com/ypcdeath/Godot-project-2DGame-nxu.git)
-Open Godot, click Import, and select the project.godot file in this repository.
-
-Click the Play button (or press F5) to run the game.
-
-🙏 Acknowledgments
-Special thanks to timothyqiu for the excellent tutorials and open-source contributions.
+### 🙏 Acknowledgments
+Special thanks to [timothyqiu](https://github.com/timothyqiu) for the excellent tutorials and open-source contributions.
